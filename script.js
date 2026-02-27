@@ -5,6 +5,10 @@ monbutton.addEventListener("click", () => {
     msg.innerHTML = p
 });
 
+document.addEventListener("keydown", (event) => {
+    console.log(event.key)
+});
+
 let titre = document.getElementById("titre")
 console.log(titre.value)
 
